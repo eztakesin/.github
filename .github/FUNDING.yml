@@ -1,17 +1,79 @@
 ✨ In a world that hums a tune I cannot echo, I am a silent cat slipping through unseen alleys. My fur bears muted tales, each mark a shadowed whisper. Cast adrift from familiar confines, I wander the night, meeting fleeting reflections in fellow strays, seeking an end.
 
-    🍎 Play Windows games on your Mac: play.ssf.network
-    📊 9 crypto exchanges on one simple screen: exchange.ssf.network
-    🛡️ A Linux OS built to resist censorship: nixos.ssf.network
-    🎮 Starry Sky Chronicle: you're the president now. What will you do? Play in your browser →
+### ☕ Support SSF
 
-☕ Support SSF
+#### 🍎 S.S.F Play [play.ssf.network](https://play.ssf.network/)
 
-SSF Play — play your Windows Steam games on Apple Silicon Macs. 10 apps. CS2 build free, $10 once for all. Based on Apple GPTK 4.0 beta 4.
+Play your Windows Steam games on Apple Silicon Macs. 10 apps. CS2 build free, $10 once for all. Based on Apple GPTK 4.0 beta 4.
 
-S.S.F Exchange (exchange.ssf.network), a read-only cross-exchange perpetuals market-structure viewer (no custody, no API keys, no trading, no investment advice).
+#### 📊 S.S.F Exchange [exchange.ssf.network](https://exchange.ssf.network/)
+
+A read-only cross-exchange perpetuals market-structure viewer (no custody, no API keys, no trading, no investment advice).
+
+#### 🛡️ Cobalt [nixos.ssf.network](https://nixos.ssf.network/)
+
+A Linux OS built to resist censorship.
+
+#### 🎮 Starry Sky Chronicle
+
+You're the president now. What will you do? [Play in your browser →](https://eztakesin.github.io/starry-sky-chronicle/play.html)
 
 Tips support continued development.
 
 github: [eztakesin]
 ko_fi: eztakesin
+
+<details><summary><small>Give me some 🍔 if you like my 📁</small></summary>
+
+- Your ⭐ and follows are the biggest support to me.
+- Card, Apple Pay or Google Pay: scan the code, or click the button for the Stripe donation page and choose any amount.
+
+  <a href="https://donate.stripe.com/7sY4gz7qeeNY0xyfeXdnW00"><img src="https://raw.githubusercontent.com/eztakesin/eztakesin/master/_img/donate/qr_7sY4gz7qeeNY0xyfeXdnW00.png" width="160" alt="Stripe QR"></a>
+
+  [![Donate with card via Stripe](https://img.shields.io/badge/Donate-Card%20via%20Stripe-635bff?logo=stripe&logoColor=white)](https://donate.stripe.com/7sY4gz7qeeNY0xyfeXdnW00)
+
+- Cryptocurrency: scan a code or copy its address; compare first/last six characters. Same at <https://play.ssf.network/donate>.
+
+<img src="https://raw.githubusercontent.com/eztakesin/eztakesin/master/_img/donate/btc.svg" width="192" align="left" alt="BTC QR"> **Bitcoin** (BTC)
+
+Taproot (bc1p); some older wallets/exchanges can't send to Taproot yet.
+
+```text
+bc1pmuuq249apm4zs83kmgj2f444xjzdzu6amlc8j056h4mvx9l7wekqy2wgv6
+```
+<br clear="left">
+
+<img src="https://raw.githubusercontent.com/eztakesin/eztakesin/master/_img/donate/evm.svg" width="184" align="left" alt="EVM QR"> **Ethereum and EVM networks**
+
+ETH/stablecoins on Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Chain, etc. Same address everywhere — lowest-fee network wins.
+
+```text
+0x2f46f5b575c4ae379b58d4471b37d2ed55397f6d
+```
+<br clear="left">
+
+<img src="https://raw.githubusercontent.com/eztakesin/eztakesin/master/_img/donate/sol.svg" width="184" align="left" alt="SOL QR"> **Solana** (SOL, USDC)
+
+No memo/tag. Copy, don't type — case matters.
+
+```text
+2pZjiHjADu2P9qwxc58pkvRWngGqBn7vE3d9gncu34XJ
+```
+<br clear="left">
+
+<img src="https://raw.githubusercontent.com/eztakesin/eztakesin/master/_img/donate/xmr.svg" width="224" align="left" alt="XMR QR"> **Monero** (XMR)
+
+Subaddress (8…), no payment ID needed.
+
+```text
+85pC3mUAFWnTjYzkEWLS3VQBZdq7FEKSbbLmeiouBnsr5PKqhuenfXPBsMYt8C6da4DnrTJ3RdjksC44zZRE6YpvJaq5fcn
+```
+<br clear="left">
+
+<img src="https://raw.githubusercontent.com/eztakesin/eztakesin/master/_img/donate/zec.svg" width="272" align="left" alt="ZEC QR"> **Zcash** (ZEC, shielded)
+
+Unified address (u1), shielded only; t-address-only exchanges can't send here.
+
+```text
+u146gwwuvfh97ufw4l329ry5ld0amxy740xjgj90wkx3qjkwc2yd6dysm6khfmk5m4mlrhkz65kmqnwxw74lytukpuqp4ymvtevsrf5fnt6uwlw4wjuvaj2saux70pjhzjhxz88z23940qgpgvzpuf0qxnehcv30y8pzu522laevjywy28
+```
